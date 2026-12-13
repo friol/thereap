@@ -1,0 +1,4 @@
+# Windows files keep CRLF line endings (cmd and Visual Studio expect them)
+*.bat text eol=crlf
+*.sln text eol=crlf
+*.vcxproj text eol=crlf

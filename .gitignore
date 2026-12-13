@@ -1,0 +1,7 @@
+bin/
+obj/
+.vs/
+*.user
+# gen/ is derived from the original thereap.exe (code, data, resources):
+# regenerate it with generate.bat instead of sharing it.
+gen/

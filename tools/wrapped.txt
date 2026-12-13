@@ -1,0 +1,6 @@
+# Functions generated as f_XXXXXX_orig and wrapped by hand-written f_XXXXXX in
+# src/patches.cpp (code before/after the original). Format: address  description
+42f9d0  selectVideoMode: fullscreen choices become a borderless window covering the screen
+445630  is display mode w x h x bpp enumerated? the 16 bit DirectX modes are reported present
+439720  setGfxMode: DirectX modes 4-9 open the borderless window with the mode's buffer size
+438bc0  loading screen step: each step stays visible at least 60 ms, at most 1 s added per loading (REAP_LOADING_MS)
