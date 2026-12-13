@@ -3,6 +3,7 @@
 ![Screenshot 1](reap_20261213_114555_054.png)
 ![Screenshot 2](reap_20261213_114727_332.png)
 ![Screenshot 3](reap_20261213_114825_551.png)
+![Screenshot 4](reap_20261213_114539_425.png)
 
 A port of `thereap.exe` (The Reap, Housemarque 1997, version of 23 December 1997)
 to a Visual Studio C++ project. A static recompiler (`tools/recomp.py`) translated
