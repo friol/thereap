@@ -5,7 +5,7 @@ to a Visual Studio C++ project. A static recompiler (`tools/recomp.py`) translat
 the original x86 code into C++, and a hand-written runtime runs it on
 Windows 10/11.
 
-The project contains **only the executable**. The game's data, levels and DLLs
+The project contains only the files needed to rebuild the executable. The game's data, levels and DLLs
 come from your own original copy.
 
 ## Requirements
