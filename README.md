@@ -1,4 +1,4 @@
-# The Reap – recompiled port for modern Windows
+# The Reap – recompiled port for modern PCs
 
 ![Screenshot 1](reap_20261213_114555_054.png)
 ![Screenshot 2](reap_20261213_114727_332.png)
